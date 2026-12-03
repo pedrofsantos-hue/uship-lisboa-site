@@ -51,7 +51,7 @@ h2{margin:0 0 12px;font-size:40px;font-weight:800;letter-spacing:-.01em;line-hei
 h1{margin:0;font-size:60px;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 .sub{margin:0;font-size:22px;line-height:1.4;font-weight:700;max-width:560px}
 .sub .tag{color:#B4E33A}
-.srch{display:flex;max-width:560px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.18)}.srch input{flex:1;min-width:0;border:0;padding:16px 18px;font:500 16px Montserrat,sans-serif;color:#202B78;outline:none}.srch input::placeholder{color:#8A90B5}.srch button{border:0;background:#D50C2F;color:#fff;font:700 15px Montserrat,sans-serif;padding:0 22px;cursor:pointer}.srch button:hover{background:#B80A28}.hero p.ex{margin:-12px 0 0;font-size:14px;color:#C8CDE3}.hero p.ex a{color:#B4E33A;text-decoration:none;font-weight:600}.hero p.ex a:hover{text-decoration:underline}
+.sbox{margin-top:40px}.srch{display:flex;max-width:640px;background:#fff;border:2px solid #202B78;border-radius:10px;overflow:hidden}.srch input{flex:1;min-width:0;border:0;padding:16px 18px;font:500 16px Montserrat,sans-serif;color:#202B78;outline:none}.srch input::placeholder{color:#8A90B5}.srch button{border:0;background:#D50C2F;color:#fff;font:700 15px Montserrat,sans-serif;padding:0 22px;cursor:pointer}.srch button:hover{background:#B80A28}.sbox p.ex{margin:12px 0 0;font-size:14px;color:#4A5280}.sbox p.ex a{color:#D50C2F;text-decoration:none;font-weight:700}.sbox p.ex a:hover{text-decoration:underline}
 .hero p.l{margin:0;font-size:17px;line-height:1.6;color:#DDE1F2;max-width:560px}
 .catalog{flex:1.3 1 520px;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:#fff;margin-right:-16px}
 .catalog img{width:100%;max-width:720px;height:auto;display:block}
@@ -106,8 +106,6 @@ footer a{color:#fff;font-weight:600}
 <h1>Lisbon’s new<br>boat chandlery.</h1>
 <p class="sub"><span class="tag">Everything you need to sail.</span><br>Over 17,000 items of marine equipment.</p>
 <p class="l">Safety, deck hardware, ropes, mooring, electronics and maintenance for sail and power. The prices of a network of more than 140 chandleries, now in Lisbon.</p>
-<form class="srch" role="search" onsubmit="return lmsGo(this.q.value)"><input name="q" type="search" placeholder="What are you looking for?" aria-label="What are you looking for?" autocomplete="off"><button type="submit">Search</button></form>
-<p class="ex">Try: <a href="#" onclick="return lmsGo(this.textContent)">VHF radio</a> · <a href="#" onclick="return lmsGo(this.textContent)">Lifejackets</a> · <a href="#" onclick="return lmsGo(this.textContent)">Anchors</a> · <a href="#" onclick="return lmsGo(this.textContent)">Electronics</a> · <a href="#" onclick="return lmsGo(this.textContent)">Antifouling</a></p>
 <div class="btns"><a class="btn" href="https://www.uship.fr/catalogue-uship">Browse the catalogue</a></div>
 </div>
 <a class="catalog" href="https://www.uship.fr/catalogue-uship"><img src="../assets/catalogo-2026.webp" alt="USHIP 2026 catalogue «navigue»" width="1100" height="1100"><span>2026 CATALOGUE · 410 PAGES</span></a>
@@ -117,6 +115,8 @@ footer a{color:#fff;font-weight:600}
 <p class="eyebrow">PRODUCTS</p><h2>What we stock.</h2>
 <p class="lead">A selection chosen for sailing the Tagus and offshore. Anything not on the shelf comes from the USHIP central warehouse. <a href="https://www.uship.fr/catalogue-uship" style="font-weight:700">Browse the USHIP catalogue</a></p>
 <div class="cards"><div class="card"><h3>Safety</h3><p>Life jackets, liferafts, harnesses and jacklines, flares and signalling, fire extinguishers.</p></div><div class="card"><h3>Deck hardware and ropes</h3><p>Blocks, cam cleats, stainless shackles and snap shackles, halyards and sheets.</p></div><div class="card"><h3>Mooring and anchoring</h3><p>Anchors, chain, fenders, mooring snubbers and windlasses.</p></div><div class="card"><h3>Maintenance</h3><p>Antifouling, fillers, adhesives, cleaning, oils and anodes.</p></div><div class="card"><h3>Electronics and onboard electrics</h3><p>VHF, GPS and chartplotters, fishfinders, batteries and LED lighting.</p></div><div class="card"><h3>Clothing</h3><p>Foul-weather gear, deck shoes and technical clothing.</p></div></div>
+<div class="sbox"><form class="srch" role="search" onsubmit="return lmsGo(this.q.value)"><input name="q" type="search" placeholder="What are you looking for?" aria-label="What are you looking for?" autocomplete="off"><button type="submit">Search</button></form>
+<p class="ex">Try: <a href="#" onclick="return lmsGo(this.textContent)">VHF radio</a> · <a href="#" onclick="return lmsGo(this.textContent)">Lifejackets</a> · <a href="#" onclick="return lmsGo(this.textContent)">Anchors</a> · <a href="#" onclick="return lmsGo(this.textContent)">Electronics</a> · <a href="#" onclick="return lmsGo(this.textContent)">Antifouling</a></p></div>
 </div></section>
 
 <section class="pad" id="marcas"><div class="wrap">

@@ -51,7 +51,7 @@ h2{margin:0 0 12px;font-size:40px;font-weight:800;letter-spacing:-.01em;line-hei
 h1{margin:0;font-size:60px;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 .sub{margin:0;font-size:22px;line-height:1.4;font-weight:700;max-width:560px}
 .sub .tag{color:#B4E33A}
-.srch{display:flex;max-width:560px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.18)}.srch input{flex:1;min-width:0;border:0;padding:16px 18px;font:500 16px Montserrat,sans-serif;color:#202B78;outline:none}.srch input::placeholder{color:#8A90B5}.srch button{border:0;background:#D50C2F;color:#fff;font:700 15px Montserrat,sans-serif;padding:0 22px;cursor:pointer}.srch button:hover{background:#B80A28}.hero p.ex{margin:-12px 0 0;font-size:14px;color:#C8CDE3}.hero p.ex a{color:#B4E33A;text-decoration:none;font-weight:600}.hero p.ex a:hover{text-decoration:underline}
+.sbox{margin-top:40px}.srch{display:flex;max-width:640px;background:#fff;border:2px solid #202B78;border-radius:10px;overflow:hidden}.srch input{flex:1;min-width:0;border:0;padding:16px 18px;font:500 16px Montserrat,sans-serif;color:#202B78;outline:none}.srch input::placeholder{color:#8A90B5}.srch button{border:0;background:#D50C2F;color:#fff;font:700 15px Montserrat,sans-serif;padding:0 22px;cursor:pointer}.srch button:hover{background:#B80A28}.sbox p.ex{margin:12px 0 0;font-size:14px;color:#4A5280}.sbox p.ex a{color:#D50C2F;text-decoration:none;font-weight:700}.sbox p.ex a:hover{text-decoration:underline}
 .hero p.l{margin:0;font-size:17px;line-height:1.6;color:#DDE1F2;max-width:560px}
 .catalog{flex:1.3 1 520px;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:#fff;margin-right:-16px}
 .catalog img{width:100%;max-width:720px;height:auto;display:block}
@@ -106,8 +106,6 @@ footer a{color:#fff;font-weight:600}
 <h1>Le nouveau<br>magasin d’accastillage<br>de Lisbonne.</h1>
 <p class="sub"><span class="tag">Tout pour naviguer.</span><br>Plus de 17 000 références d’équipement nautique.</p>
 <p class="l">Sécurité, accastillage, cordages, mouillage, électronique et entretien pour la voile et le moteur. Les prix d’un réseau de plus de 140 magasins, désormais à Lisbonne.</p>
-<form class="srch" role="search" onsubmit="return lmsGo(this.q.value)"><input name="q" type="search" placeholder="Que cherchez-vous ?" aria-label="Que cherchez-vous ?" autocomplete="off"><button type="submit">Rechercher</button></form>
-<p class="ex">Exemples : <a href="#" onclick="return lmsGo(this.textContent)">VHF</a> · <a href="#" onclick="return lmsGo(this.textContent)">Gilets</a> · <a href="#" onclick="return lmsGo(this.textContent)">Ancres</a> · <a href="#" onclick="return lmsGo(this.textContent)">Électronique</a> · <a href="#" onclick="return lmsGo(this.textContent)">Antifouling</a></p>
 <div class="btns"><a class="btn" href="https://www.uship.fr/catalogue-uship">Voir le catalogue</a></div>
 </div>
 <a class="catalog" href="https://www.uship.fr/catalogue-uship"><img src="../assets/catalogo-2026.webp" alt="Catalogue USHIP 2026 «navigue»" width="1100" height="1100"><span>CATALOGUE 2026 · 410 PAGES</span></a>
@@ -117,6 +115,8 @@ footer a{color:#fff;font-weight:600}
 <p class="eyebrow">PRODUITS</p><h2>En magasin.</h2>
 <p class="lead">Une sélection pensée pour naviguer sur le Tage et au large. Ce qui n’est pas en rayon arrive de la centrale USHIP. <a href="https://www.uship.fr/catalogue-uship" style="font-weight:700">Feuilleter le catalogue USHIP</a></p>
 <div class="cards"><div class="card"><h3>Sécurité</h3><p>Gilets de sauvetage, radeaux, harnais et lignes de vie, signalisation et extincteurs.</p></div><div class="card"><h3>Accastillage et cordages</h3><p>Poulies, bloqueurs, coinceurs, manilles et mousquetons inox, drisses et écoutes.</p></div><div class="card"><h3>Mouillage et amarrage</h3><p>Ancres, chaînes, pare-battages, amortisseurs et guindeaux.</p></div><div class="card"><h3>Entretien</h3><p>Antifoulings, mastics, collage, nettoyage, huiles et anodes.</p></div><div class="card"><h3>Électronique et électricité</h3><p>VHF, GPS et traceurs, sondeurs, batteries et éclairage LED.</p></div><div class="card"><h3>Équipement</h3><p>Cirés, chaussures de pont et vêtements techniques.</p></div></div>
+<div class="sbox"><form class="srch" role="search" onsubmit="return lmsGo(this.q.value)"><input name="q" type="search" placeholder="Que cherchez-vous ?" aria-label="Que cherchez-vous ?" autocomplete="off"><button type="submit">Rechercher</button></form>
+<p class="ex">Exemples : <a href="#" onclick="return lmsGo(this.textContent)">VHF</a> · <a href="#" onclick="return lmsGo(this.textContent)">Gilets</a> · <a href="#" onclick="return lmsGo(this.textContent)">Ancres</a> · <a href="#" onclick="return lmsGo(this.textContent)">Électronique</a> · <a href="#" onclick="return lmsGo(this.textContent)">Antifouling</a></p></div>
 </div></section>
 
 <section class="pad" id="marcas"><div class="wrap">
