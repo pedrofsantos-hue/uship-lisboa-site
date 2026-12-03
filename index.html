@@ -86,7 +86,7 @@ section.pad{padding:88px 0 40px}
 .contact .c{flex:1 1 520px;display:flex;flex-direction:column;gap:14px}
 .contact h2{margin:0}
 .contact .lead{margin:0}
-.contact .mail{font-size:26px;font-weight:700;text-decoration:none;word-break:break-word}
+.mailrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.copy{border:2px solid #202B78;background:#fff;color:#202B78;font:700 14px Montserrat,sans-serif;padding:8px 16px;border-radius:8px;cursor:pointer}.copy:hover{background:#202B78;color:#fff}.contact .mail{font-size:26px;font-weight:700;text-decoration:none;word-break:break-word}
 .contact img{height:64px;width:auto}
 footer{background:#161E57;color:#C8CDE3;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-top:40px;padding-bottom:40px}
@@ -142,7 +142,7 @@ footer a{color:#fff;font-weight:600}
 
 <section id="contacto"><div class="wrap contact">
 <div class="c"><p class="eyebrow" style="margin:0">CONTACTO</p><h2>Fale connosco.</h2><p class="lead">Pedidos de produto, orçamentos para clubes e profissionais ou dúvidas sobre equipamento.</p>
-<a class="mail" href="mailto:info@lisboamarine.com">info@lisboamarine.com</a></div>
+<div class="mailrow"><a class="mail" href="mailto:info@lisboamarine.com">info@lisboamarine.com</a><button type="button" class="copy" data-done="Copiado ✓" onclick="var b=this,t=b.textContent;navigator.clipboard.writeText('info@lisboamarine.com').then(function(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t},2000)})">Copiar</button></div></div>
 <img src="assets/uship-cores.webp" alt="USHIP — Tout pour naviguer" width="214" height="64">
 </div></section>
 </main>
