@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://uship-lisboa.com/sitemap.xml
